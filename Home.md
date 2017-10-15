@@ -5,7 +5,7 @@ Suggested Reading Order:
 
 Indroduction  
 Use Case Model  
-Process View  
-Logical View  
 Deployment View  
 Implementation View  
+Process View  
+Logical View    
