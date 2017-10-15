@@ -16,7 +16,7 @@ The diagram above depicts the sequence of a user signing up to use the platform:
 
 The diagram above depicts the sequence of a user making an evaluation on the platform:
 
-1.  The user beings by inputting the details of the house being evaluated
+1.  The user begins by inputting the details of the house being evaluated
 2.  The most up to date set of weights (from the neural network) is then retrieved from the database
 3.  A new Evaluation record is then created in the database (with reference to the weight set used)
 
@@ -26,4 +26,7 @@ The diagram above depicts the sequence of a user making an evaluation on the pla
 
 The diagram above depicts the sequence of a user viewing an evaluation they have made on the platform:
 
-1.  
+1.  The user begins by selecting the evaluation to be viewed
+2.  A new view evaluation activity is then created, and sent the ID of the evaluation to be viewed
+3.  The evaluation's details are then retrieved from the database
+4.  The details are displayed to the user
