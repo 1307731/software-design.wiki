@@ -1,3 +1,5 @@
 # Sequence Diagrams
 
-## Sign Up Sequence Diagram
+## Sign Up Sequence Diagram  
+
+[[images/SignUpSequenceDiagram.jpg]]
