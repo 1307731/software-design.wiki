@@ -3,9 +3,9 @@ All members are registered Computer Science students at the University of Witwat
 
 Suggested Reading Order:
 
-Indroduction  
-Use Case Model  
-Deployment View  
-Implementation View  
-Process View  
-Logical View    
+1.  Introduction  
+2.  Use Case Model  
+3.  Deployment View  
+4.  Implementation View  
+5.  Process View  
+6.  Logical View    
