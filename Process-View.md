@@ -19,3 +19,11 @@ The diagram above depicts the sequence of a user making an evaluation on the pla
 1.  The user beings by inputting the details of the house being evaluated
 2.  The most up to date set of weights (from the neural network) is then retrieved from the database
 3.  A new Evaluation record is then created in the database (with reference to the weight set used)
+
+## View Evaluation Sequence Diagram
+
+[[images/ViewEvaluationSequenceDiagram.jpg]]
+
+The diagram above depicts the sequence of a user viewing an evaluation they have made on the platform:
+
+1.  
