@@ -4,12 +4,18 @@
 
 [[images/SignUpSequenceDiagram.jpg]]  
 
-The diagram above depicts a user signing up to use the platform: 
+The diagram above depicts the sequence of a user signing up to use the platform: 
  
-* The user begins by inputting their details on the sign up form  
-* If their details are valid, a new user account is created
-* Otherwise, the user is notified of the invalid details entered
+1.  The user begins by inputting their details on the sign up form  
+2.  If their details are invalid, the user is notified of the invalid details entered
+3.  Otherwise, a new user record is created in the database
 
 ## Make Evaluation Sequence Diagram
 
 [[images/MakeEvaluationSequenceDiagram.jpg]]
+
+The diagram above depicts the sequence of a user making an evaluation on the platform:
+
+1.  The user beings by inputting the details of the house being evaluated
+2.  The most up to date set of weights (from the neural network) is then retrieved from the database
+3.  A new Evaluation record is then created in the database (with reference to the weight set used)
