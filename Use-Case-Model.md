@@ -2,12 +2,7 @@
 
 [[images/UseCaseDiagram.jpg]]
 
-The diagram above depicts the primary actor, a property valuer, interacting with the following use cases:  
-
-* SignUp - creation of a new user account
-* MakeEvaluation - creation of a new evaluation
-* ViewEvaluation - viewing an existing evaluation
-* SaveFavourite - save an evaluation to their favourites
+The diagram above depicts the primary actor, a property valuer, interacting with the system through the 4 use cases specified below.  
 
 # Use Case Specifications
 
