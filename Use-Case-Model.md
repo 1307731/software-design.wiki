@@ -8,3 +8,7 @@ The diagram above depicts the primary actor, a property valuer, interacting with
 * MakeEvaluation - creation of a new evaluation
 * ViewEvaluation - viewing an existing evaluation
 * SaveFavourite - save an evaluation to their favourites
+
+# Use Case Specifications
+
+[[images/SignUpUC.jpg]]
