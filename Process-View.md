@@ -1,3 +1,5 @@
+The process view illustrates the dynamic aspects of the system, by describing the system's processes. Focus is put on the system's communications that occur at run-time. Sequence Diagrams are the main diagrams used to depict these processes, and relate closely to the sequence of events described in the use cases.
+
 # Sequence Diagrams
 
 ## Sign Up Sequence Diagram  
