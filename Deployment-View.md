@@ -1,4 +1,4 @@
-The deployment view, also known as the physical view, describes the system from a system engineer's perspective, and depicts the deployment of software components on the physical components. The main UML diagram used to represent the physical view is the deployment diagram.
+The deployment view, also known as the physical view, describes the system from a system engineer's perspective, and depicts the deployment of software components on the physical layer. The main UML diagram used to represent the physical view is the deployment diagram.
 
 # Deployment Diagram
 
