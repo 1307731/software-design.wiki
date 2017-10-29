@@ -2,7 +2,7 @@ The Use Case View encompasses the use cases that describe the behaviour of the s
 
 # Use Case Diagram
 
-[[images/UseCaseDiagram.jpg]]
+[[images/UseCaseDiagram.png]]
 
 The diagram above depicts the primary actor, a property valuer, interacting with the system through the 4 use cases specified below.  
 
