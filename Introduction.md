@@ -1,6 +1,6 @@
 # Introduction
 
-[[images/headerLogoCopy.jpeg]]
+[[images/headerLogo.jpeg]]
 
 ## The Problem
 
