@@ -1,3 +1,5 @@
+The implementation view,  also known as the development view, describes a system from the programmer's perspective. The UML component diagram is the main diagram to describe the system components implemented, and how they interact.
+
 # Component Diagram
 
 [[images/ComponentView.jpg]]
