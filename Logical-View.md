@@ -1,4 +1,4 @@
-The logical view focuses on the functionality provided by the system to end-users. The main UML diagram used to depict the logical view is the class diagram. 
+The logical view focuses on how the system's components provide their functionality to end-users. The main UML diagram used to depict the logical view is the class diagram. 
 
 # Domain Model
 
