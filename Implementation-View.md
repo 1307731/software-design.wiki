@@ -1,11 +1,12 @@
-The implementation view,  also known as the development view, describes a system from the programmer's perspective. The UML component diagram is the main diagram to describe the system components implemented, and how they interact.
+The implementation view,  also known as the development view, describes a system from the programmer's perspective. 
+The UML component diagram is the main diagram used to describe the system components and how they interact.
 
 # Component Diagram
 
 [[images/ComponentView.jpg]]
 
-The diagram above outlines the components implemented on the platform, and their interactions.
-The android habitat component interacts with the various PHP interfaces in order to access mySQL and make changes to the database.
+The diagram above outlines the components implemented in the Habitat platform and their interactions.
+The Android Habitat component interacts with the various PHP interfaces in order to access mySQL and make changes to the database.
 
 The components provide the following functionality:
 
