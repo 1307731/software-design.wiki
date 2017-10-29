@@ -11,10 +11,10 @@ The diagram above depicts the primary actor, a property valuer, interacting with
 
 # Use Case Specifications
 
-UC-1: SignUp
+## UC-1: SignUp
 
 [[images/SignUpUC.jpg]]
 
-UC-2: MakeEvaluation
+## UC-2: MakeEvaluation
 
-[[images/MakeEvaluation.jpg]]
+[[images/MakeEvaluationUC.jpg]]
