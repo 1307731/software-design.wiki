@@ -1,4 +1,4 @@
-The process view illustrates the dynamic aspects of the system by describing the processes and communications that occur at run-time. Sequence Diagrams are the main UML diagrams used to depict these processes, and relate closely to the sequence of events described in use case specifications.
+The process view illustrates the dynamic aspects of the system by describing the processes and communications that occur at run-time. Sequence Diagrams are the main UML diagrams used to depict these processes, and relate closely to the flow of events described in the use case specifications.
 
 # Sequence Diagrams
 
