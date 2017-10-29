@@ -9,4 +9,3 @@ The components provide the following functionality:
 
 1. **Android Habitat** provides the user interface through which users can enter sign-up, login and evaluation data, as well as view existing evaluations and flag houses as favourites.
 2. **PHP Interfaces** provide Android Habitat with the following:
-a. 
