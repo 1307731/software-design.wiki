@@ -32,3 +32,14 @@ The diagram above depicts the sequence of a user viewing an evaluation they have
 2.  A new view evaluation activity is then created, and sent the ID of the evaluation to be viewed
 3.  The evaluation's details are then retrieved from the database
 4.  The details are displayed to the user
+
+## Save Favourite Sequence Diagram
+
+[[images/SaveFavouriteSequenceDiagram.jpg]]
+
+The diagram above depicts the sequence of a user viewing an evaluation they have made on the platform:
+
+1.  The user begins by selecting the evaluation to be viewed
+2.  A new view evaluation activity is then created, and sent the ID of the evaluation to be viewed
+3.  The evaluation's details are then retrieved from the database
+4.  The details are displayed to the user
