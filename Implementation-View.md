@@ -20,3 +20,4 @@ The components provide the following functionality:
 * List evaluations provides the application with the functionality to retrieve all evaluations meeting a certain criteria
 * Flag fav provides the user with the ability to favourite a house
 * Check fav provides the application with the functionality to check if the current user has favorited a house
+3. **The mySQL interface** provides PHP with the functionality to make its changes to the database
