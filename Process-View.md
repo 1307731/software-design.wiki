@@ -37,9 +37,8 @@ The diagram above depicts the sequence of a user viewing an evaluation they have
 
 [[images/SaveFavouriteSequenceDiagram.jpg]]
 
-The diagram above depicts the sequence of a user viewing an evaluation they have made on the platform:
+The diagram above depicts the sequence of a user Favoriting an evaluation they are viewing:
 
-1.  The user begins by selecting the evaluation to be viewed
-2.  A new view evaluation activity is then created, and sent the ID of the evaluation to be viewed
-3.  The evaluation's details are then retrieved from the database
-4.  The details are displayed to the user
+1.  The user indicates that they want to favourite an evaluation
+2.  A new favourite record is then created in the database
+3.  The view evaluation activity reflects that the evaluation has been favourited
